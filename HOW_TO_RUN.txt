@@ -1,0 +1,56 @@
+================================================================================
+              FOUNDSTACK — MULTI-AGENT AI SAAS PLATFORM FOR SOLOPRENEURS
+                     "Build a Company Before You Build a Team."
+================================================================================
+
+FoundStack provides solo founders with a coordinated AI executive team across
+CTO, CFO, Product Manager, and CMO (plus extensible CEO, Sales, and HR advisors)
+backed by a shared startup brain, role-scoped RAG, deterministic Budget & Timeline
+calculators, explainable conflict detection, a bounded Executive Meeting Engine,
+human approval gates, task persistence, proactive risk monitoring, and a
+multi-configuration research evaluation benchmark.
+
+--------------------------------------------------------------------------------
+HOW TO RUN (1-CLICK SETUP)
+--------------------------------------------------------------------------------
+
+1. PREREQUISITES:
+   - Python 3.11+ (with "Add Python to PATH" enabled)
+   - Node.js 18+ and npm
+   - Optional: Docker Desktop for PostgreSQL 16 + pgvector (`docker compose up -d`).
+     If PostgreSQL is not running locally, FoundStack uses local persistent SQLite
+     (`backend/foundstack.db`) automatically.
+
+2. STARTING FOUNDSTACK:
+   - Double-click "start_foundstack.bat" (or run Backend & Frontend manually):
+     Backend:  cd backend && python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+     Frontend: cd frontend && npm run dev
+   - Open http://localhost:3000 in your browser.
+
+3. STOPPING FOUNDSTACK:
+   - Close the two command prompt windows, or double-click "stop_foundstack.bat".
+
+--------------------------------------------------------------------------------
+SEMINAR DEMO FLOW (ADITYA'S 90-DAY LAUNCH QUESTION)
+--------------------------------------------------------------------------------
+1. On http://localhost:3000 click "Launch Aditya Demo (₹5L / 90 Days / 2 Devs)".
+2. Inspect /dashboard: Budget ₹5,00,000, 90-day deadline, 2 developers, Proactive
+   Risk Monitor, Pending Approvals, AI Team Status, and Audit Activity.
+3. Open /workspace and submit: "Can we launch the MVP in 90 days?"
+   (Observe single-agent vs cross-functional routing, deterministic Budget &
+   Timeline tool calculations, and 3 detected cross-functional conflicts.)
+4. Open /meetings to inspect the 3-round Executive Meeting (Agenda, Initial
+   Positions, Objections, Bounded Revisions, Consensus, Unresolved Dissent) and
+   click "Stream SSE Transcript" to test live Server-Sent Events playback.
+5. Open /decisions to inspect Options, Evidence, Assumptions, Risks, and Dissent,
+   then click "Approve & Generate Execution Tasks".
+6. Open /tasks, /memory, /audit, /knowledge, /team, and /evaluation to verify
+   persisted tasks, authoritative Organizational Memory, immutable Audit Logs,
+   role-scoped RAG isolation, and the 60-100 scenario 3-way research benchmark.
+
+--------------------------------------------------------------------------------
+API DOCS & HEALTH CHECK
+--------------------------------------------------------------------------------
+- Interactive API Swagger Docs: http://127.0.0.1:8000/docs
+- Health & Provider Status:     http://127.0.0.1:8000/health
+================================================================================

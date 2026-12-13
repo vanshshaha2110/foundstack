@@ -1,0 +1,23 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: foundstack-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: foundstack
+      POSTGRES_PASSWORD: foundstack_pass
+      POSTGRES_DB: foundstack
+    ports:
+      - "5432:5432"
+    volumes:
+      - foundstack_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U foundstack -d foundstack"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  foundstack_pgdata:
